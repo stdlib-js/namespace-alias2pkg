@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-16)
+## Unreleased (2026-12-05)
 
 <section class="features">
 
